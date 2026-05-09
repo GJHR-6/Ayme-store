@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fdfaf3;
+  --color-gold-100: #f5e9c5;
+  --color-gold-200: #e8cb82;
+  --color-gold-300: #d4a843;
+  --color-gold-400: #c09020;
+  --color-gold-500: #a07500;
+  --color-gold-600: #835b00;
+  --color-gold-700: #664500;
+  --color-gold-800: #4a3000;
+  --color-gold-900: #2e1d00;
+}
+
+:root {
+  --background: #fdfaf3;
+  --foreground: #1c1008;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "name": "Aretes Dorados Luna",
+    "description": "Aretes en forma de luna creciente bañados en oro de 18k. Delicados y elegantes para cualquier ocasión.",
+    "price": 350,
+    "category": "joyeria",
+    "emoji": "🌙",
+    "image": null,
+    "available": true,
+    "stock": 10
+  },
+  {
+    "id": "2",
+    "name": "Collar Estrella",
+    "description": "Cadena fina con dije de estrella bañado en oro. Perfecto para el uso diario o una noche especial.",
+    "price": 480,
+    "category": "joyeria",
+    "emoji": "⭐",
+    "image": null,
+    "available": true,
+    "stock": 8
+  },
+  {
+    "id": "3",
+    "name": "Pulsera Tejida Oro",
+    "description": "Pulsera con tejido artesanal y detalles bañados en oro. Ajustable, cómoda y elegante.",
+    "price": 290,
+    "category": "joyeria",
+    "emoji": "✨",
+    "image": null,
+    "available": true,
+    "stock": 15
+  },
+  {
+    "id": "4",
+    "name": "Anillo Minimalista",
+    "description": "Anillo delgado bañado en oro. Diseño minimalista que se adapta a cualquier estilo.",
+    "price": 200,
+    "category": "joyeria",
+    "emoji": "💍",
+    "image": null,
+    "available": false,
+    "stock": 0
+  },
+  {
+    "id": "5",
+    "name": "Loción Noche Dorada",
+    "description": "Perfume de larga duración con notas de vainilla, ámbar y sándalo. Intenso y sofisticado. 50ml.",
+    "price": 650,
+    "category": "lociones",
+    "emoji": "🌸",
+    "image": null,
+    "available": true,
+    "stock": 6
+  },
+  {
+    "id": "6",
+    "name": "Perfume Floral Gold",
+    "description": "Fragancia floral con base de almizcle y toques cítricos. Elegante, fresco y duradero. 30ml.",
+    "price": 550,
+    "category": "lociones",
+    "emoji": "🌺",
+    "image": null,
+    "available": true,
+    "stock": 7
+  },
+  {
+    "id": "7",
+    "name": "Crema Luminosa",
+    "description": "Crema hidratante con partículas doradas. Deja la piel suave, nutrida y con brillo natural. 200ml.",
+    "price": 420,
+    "category": "lociones",
+    "emoji": "💫",
+    "image": null,
+    "available": true,
+    "stock": 12
+  },
+  {
+    "id": "8",
+    "name": "Set Aretes + Collar",
+    "description": "Conjunto coordinado de aretes de aro y collar con dije. Bañados en oro de 18k. Ideal como regalo.",
+    "price": 780,
+    "category": "sets",
+    "emoji": "💛",
+    "image": null,
+    "available": true,
+    "stock": 4
+  }
+]
