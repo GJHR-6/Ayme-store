@@ -1,8 +1,6 @@
 import ProductCard from "@/components/ProductCard";
-import productsData from "@/data/products.json";
+import { getProducts } from "@/lib/products";
 import type { Product } from "@/types/product";
-
-const products = productsData as Product[];
 
 const categoryLabels: Record<string, string> = {
   joyeria: "Joyería",
@@ -11,7 +9,9 @@ const categoryLabels: Record<string, string> = {
   accesorios: "Accesorios",
 };
 
-export default function CatalogoPage() {
+export default async function CatalogoPage() {
+  const products = await getProducts();
+
   const grouped = products.reduce<Record<string, Product[]>>((acc, p) => {
     if (!acc[p.category]) acc[p.category] = [];
     acc[p.category].push(p);
@@ -20,7 +20,6 @@ export default function CatalogoPage() {
 
   return (
     <div className="max-w-5xl mx-auto px-4 py-16">
-      {/* Header */}
       <div className="text-center mb-14">
         <p className="text-gold-500 text-xs font-semibold tracking-[0.25em] uppercase mb-3">
           Colección completa
@@ -37,7 +36,6 @@ export default function CatalogoPage() {
         </p>
       </div>
 
-      {/* Categories */}
       {Object.entries(grouped).map(([category, items]) => (
         <section key={category} className="mb-16">
           <div className="flex items-center gap-4 mb-8">

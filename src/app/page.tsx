@@ -1,13 +1,10 @@
 import Link from "next/link";
 import ProductCard from "@/components/ProductCard";
 import { storeConfig } from "@/config/store";
-import productsData from "@/data/products.json";
-import type { Product } from "@/types/product";
+import { getFeaturedProducts } from "@/lib/products";
 
-const products = productsData as Product[];
-
-export default function Home() {
-  const featured = products.filter((p) => p.available && p.stock > 0).slice(0, 3);
+export default async function Home() {
+  const featured = await getFeaturedProducts(3);
 
   return (
     <div>
